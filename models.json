@@ -1,7 +1,7 @@
 [
   {
-    "n": "mimo-v2.6-pro",
-    "minVram": 569.29,
+    "n": "mimo-v2.6-flash",
+    "minVram": 176.68,
     "speed": 3
   },
   {
@@ -10,63 +10,13 @@
     "speed": 3
   },
   {
-    "n": "deepseek-v4.1-flash:1017",
-    "minVram": 511.06,
-    "speed": 3
-  },
-  {
-    "n": "deepseek-v4.1-flash",
-    "minVram": 511.06,
-    "speed": 3
-  },
-  {
-    "n": "kimi-k2.6",
-    "minVram": 624.91,
-    "speed": 3
-  },
-  {
-    "n": "mimo-v2.6-flash",
-    "minVram": 176.68,
-    "speed": 3
-  },
-  {
-    "n": "gpt-oss:20b",
-    "minVram": 14.47,
-    "speed": 3
-  },
-  {
-    "n": "gemma4:31b",
-    "minVram": 65.67,
-    "speed": 3
-  },
-  {
     "n": "hy4",
     "minVram": 1626.38,
     "speed": 3
   },
   {
-    "n": "ergo",
-    "minVram": 657.36,
-    "speed": 3
-  },
-  {
-    "n": "kimi-k3.1-pro",
-    "minVram": 1639.36,
-    "speed": 3
-  },
-  {
-    "n": "glm-5.3-flash",
-    "minVram": 344.66,
-    "speed": 3
-  },
-  {
-    "n": "deepseek-v4.1-flash:1214",
-    "minVram": 535.81,
-    "speed": 3
-  },
-  {
-    "n": "clef:27b",
-    "minVram": 57.72,
+    "n": "deepseek-v4.1-flash:1017",
+    "minVram": 511.06,
     "speed": 3
   },
   {
@@ -75,13 +25,43 @@
     "speed": 3
   },
   {
-    "n": "glm-5.3",
-    "minVram": 793.21,
+    "n": "nemotron-3-super",
+    "minVram": 242.03,
     "speed": 3
   },
   {
-    "n": "deepseek-v4-pro:0813",
-    "minVram": 937.38,
+    "n": "ergo",
+    "minVram": 657.36,
+    "speed": 3
+  },
+  {
+    "n": "clef:27b",
+    "minVram": 57.72,
+    "speed": 3
+  },
+  {
+    "n": "kimi-k3.1-pro",
+    "minVram": 1639.36,
+    "speed": 3
+  },
+  {
+    "n": "gpt-oss:120b",
+    "minVram": 68.55,
+    "speed": 3
+  },
+  {
+    "n": "kimi-k2.6",
+    "minVram": 624.91,
+    "speed": 3
+  },
+  {
+    "n": "deepseek-v4.1-flash",
+    "minVram": 511.06,
+    "speed": 3
+  },
+  {
+    "n": "glm-5.3-flash",
+    "minVram": 344.66,
     "speed": 3
   },
   {
@@ -90,13 +70,33 @@
     "speed": 3
   },
   {
-    "n": "nemotron-3-super",
-    "minVram": 242.03,
+    "n": "gpt-oss:20b",
+    "minVram": 14.47,
     "speed": 3
   },
   {
-    "n": "gpt-oss:120b",
-    "minVram": 68.55,
+    "n": "mimo-v2.6-pro",
+    "minVram": 569.29,
+    "speed": 3
+  },
+  {
+    "n": "deepseek-v4-pro:0813",
+    "minVram": 937.38,
+    "speed": 3
+  },
+  {
+    "n": "gemma4:31b",
+    "minVram": 65.67,
+    "speed": 3
+  },
+  {
+    "n": "glm-5.3",
+    "minVram": 793.21,
+    "speed": 3
+  },
+  {
+    "n": "deepseek-v4.1-flash:1214",
+    "minVram": 535.81,
     "speed": 3
   },
   {
@@ -115,12 +115,12 @@
     "speed": 3
   },
   {
-    "n": "hf.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
+    "n": "hf.co/unsloth/Qwen3.8-Flash-Next-GGUF",
     "minVram": 185.79,
     "speed": 3
   },
   {
-    "n": "hf.co/unsloth/Qwen3.8-Flash-Next-GGUF",
+    "n": "hf.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
     "minVram": 185.79,
     "speed": 3
   },
@@ -135,13 +135,13 @@
     "speed": 3
   },
   {
-    "n": "hf.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
-    "minVram": 28.69,
+    "n": "hf.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+    "minVram": 27.37,
     "speed": 3
   },
   {
-    "n": "hf.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-    "minVram": 27.37,
+    "n": "hf.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
+    "minVram": 28.69,
     "speed": 3
   },
   {
@@ -165,6 +165,11 @@
     "speed": 3
   },
   {
+    "n": "hf.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+    "minVram": 28.24,
+    "speed": 3
+  },
+  {
     "n": "hf.co/handy-computer/Qwen3-ASR-1.7B-gguf",
     "minVram": 2.14,
     "speed": 3
@@ -172,11 +177,6 @@
   {
     "n": "hf.co/unsloth/MiniMax-H3-GGUF",
     "minVram": 21.12,
-    "speed": 3
-  },
-  {
-    "n": "hf.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
-    "minVram": 28.24,
     "speed": 3
   },
   {
@@ -190,18 +190,23 @@
     "speed": 3
   },
   {
-    "n": "hf.co/unsloth/Qwen3.6-35B-A3B-MTP-GGUF",
-    "minVram": 37.28,
-    "speed": 3
-  },
-  {
     "n": "hf.co/agentionai/Qwen3.8-Flash-Next-Gyro-GGUF",
     "minVram": 132.03,
     "speed": 3
   },
   {
+    "n": "hf.co/unsloth/Qwen3.6-35B-A3B-MTP-GGUF",
+    "minVram": 37.28,
+    "speed": 3
+  },
+  {
     "n": "hf.co/unsloth/Qwen3.5-9B-GGUF",
     "minVram": 9.4,
+    "speed": 3
+  },
+  {
+    "n": "hf.co/turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
+    "minVram": 7.89,
     "speed": 3
   },
   {
@@ -215,13 +220,13 @@
     "speed": 3
   },
   {
-    "n": "hf.co/turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
-    "minVram": 7.89,
+    "n": "hf.co/byteshape/Qwen3.8-27B-GGUF",
+    "minVram": 28.69,
     "speed": 3
   },
   {
-    "n": "hf.co/byteshape/Qwen3.8-27B-GGUF",
-    "minVram": 28.69,
+    "n": "hf.co/bartowski/TheDrummer_Artemis-31B-v1.2-GGUF",
+    "minVram": 32.23,
     "speed": 3
   },
   {
@@ -240,13 +245,13 @@
     "speed": 3
   },
   {
-    "n": "hf.co/unsloth/Qwen-Image-2.1-Turbo-GGUF",
-    "minVram": 7.47,
+    "n": "hf.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+    "minVram": 28.24,
     "speed": 3
   },
   {
-    "n": "hf.co/bartowski/TheDrummer_Artemis-31B-v1.2-GGUF",
-    "minVram": 32.23,
+    "n": "hf.co/unsloth/Qwen-Image-2.1-Turbo-GGUF",
+    "minVram": 7.47,
     "speed": 3
   },
   {
@@ -255,23 +260,18 @@
     "speed": 3
   },
   {
-    "n": "hf.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-    "minVram": 28.24,
-    "speed": 3
-  },
-  {
     "n": "hf.co/mradermacher/Ornith-1.5-9B-uncensored-GGUF",
     "minVram": 9.4,
     "speed": 3
   },
   {
-    "n": "hf.co/unsloth/Qwen3.6-35B-A3B-GGUF",
-    "minVram": 36.39,
+    "n": "hf.co/city96/umt5-xxl-encoder-gguf",
+    "minVram": 5.96,
     "speed": 3
   },
   {
-    "n": "hf.co/city96/umt5-xxl-encoder-gguf",
-    "minVram": 5.96,
+    "n": "hf.co/unsloth/Qwen3.6-35B-A3B-GGUF",
+    "minVram": 36.39,
     "speed": 3
   },
   {
@@ -285,13 +285,13 @@
     "speed": 3
   },
   {
-    "n": "hf.co/turintech/gemma-4-E4B-it-Artemis-GGUF",
-    "minVram": 7.84,
+    "n": "hf.co/strata-engine/Qwen4-35B-A3B-Strata",
+    "minVram": 21.5,
     "speed": 3
   },
   {
-    "n": "hf.co/strata-engine/Qwen4-35B-A3B-Strata",
-    "minVram": 21.5,
+    "n": "hf.co/turintech/gemma-4-E4B-it-Artemis-GGUF",
+    "minVram": 7.84,
     "speed": 3
   },
   {
@@ -305,6 +305,11 @@
     "speed": 3
   },
   {
+    "n": "hf.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+    "minVram": 20.06,
+    "speed": 3
+  },
+  {
     "n": "hf.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF",
     "minVram": 9.4,
     "speed": 3
@@ -315,18 +320,18 @@
     "speed": 3
   },
   {
+    "n": "hf.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
+    "minVram": 58.29,
+    "speed": 3
+  },
+  {
     "n": "hf.co/DeepBeepMeep/MiniMax-H3",
     "minVram": 27.04,
     "speed": 3
   },
   {
-    "n": "hf.co/Serveurperso/Qwen3-TTS-GGUF",
-    "minVram": 0.96,
-    "speed": 3
-  },
-  {
-    "n": "hf.co/unsloth/Qwen3.5-4B-GGUF",
-    "minVram": 4.42,
+    "n": "hf.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
+    "minVram": 59.2,
     "speed": 3
   },
   {
@@ -335,33 +340,28 @@
     "speed": 3
   },
   {
-    "n": "hf.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
-    "minVram": 58.29,
-    "speed": 3
-  },
-  {
-    "n": "hf.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
-    "minVram": 206.44,
-    "speed": 3
-  },
-  {
-    "n": "hf.co/turintech/Qwen3.5-4B-Artemis-GGUF",
+    "n": "hf.co/unsloth/Qwen3.5-4B-GGUF",
     "minVram": 4.42,
     "speed": 3
   },
   {
-    "n": "hf.co/peculiar-ragdoll/Dirk-Qwen3.8-27B-GGUF",
-    "minVram": 28.24,
+    "n": "hf.co/ggml-org/Qwen4-35B-A3B-GGUF",
+    "minVram": 58.29,
     "speed": 3
   },
   {
-    "n": "hf.co/turintech/Qwen3.5-9B-Artemis-GGUF",
-    "minVram": 9.4,
+    "n": "hf.co/Serveurperso/Qwen3-TTS-GGUF",
+    "minVram": 0.96,
     "speed": 3
   },
   {
     "n": "hf.co/bartowski/MiMo-V2.6-Distill-Qwen-9B-GGUF",
     "minVram": 9.4,
+    "speed": 3
+  },
+  {
+    "n": "hf.co/handy-computer/cohere-transcribe-2.0-gguf",
+    "minVram": 2.25,
     "speed": 3
   }
 ]
